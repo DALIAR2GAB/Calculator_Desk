@@ -1,0 +1,49 @@
+﻿<Window x:Class="calculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:calculator"
+        mc:Ignorable="d"
+        Title="Calculator" Height="450" Width="347" Background="Black">
+    <StackPanel Margin="10,0,0,-6">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="158*"/>
+                <ColumnDefinition Width="189*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBox Margin="16,26,17,-73" Grid.ColumnSpan="2" Name="textbox"></TextBox>
+            <Button Margin="21,95,41,-140" Content="Del" Name="del" FontSize="20" Click="del_Click"/>
+            <Button Margin="126,95,16,-140" Content="OFF" FontSize="20" Name="off" Click="off_Click" Grid.ColumnSpan="2" Background="Green"/>
+            <Button Margin="21,171,76,-214" Content="7" FontSize="20" Name="num7" Click="num7_Click"/>
+            <Button Margin="91,171,177,-214" Content="8" FontSize="20" Name="num8" Grid.ColumnSpan="2" Click="num8_Click" ></Button>
+            <Button Margin="19,171,96,-214" Grid.Column="1" FontSize="20" Name="num9" Click="num9_Click">9</Button>
+            <Button Margin="26,233,66,-281" RenderTransformOrigin="0.495,0.161" FontSize="20" Name="num4" Click="num4_Click">
+                <Button.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform AngleY="-1.27"/>
+                        <RotateTransform/>
+                        <TranslateTransform Y="-1.745"/>
+                    </TransformGroup>
+                </Button.RenderTransform>
+                4
+            </Button>
+
+            <Button Grid.ColumnSpan="2" Margin="91,233,177,-276" FontSize="20" Name="num5" Click="num5_Click">5</Button>
+            <Button Margin="19,235,92,-278" FontSize="20" Name="num6" Grid.Column="1">6</Button>
+            <Button Margin="22,302,76,-345"  Content="1" FontSize="20" Name="num1" Click="num1_Click"/>
+            <Button Margin="91,302,177,-345" Grid.ColumnSpan="2" FontSize="20" Name="num2" Click="num2_Click">2</Button>
+            <Button Margin="19,302,91,-345" Grid.Column="1" Name="num3" FontSize="20" Click="num3_Click">3</Button>
+
+            <Button Margin="98,171,17,-214" Grid.Column="1" Content="/" FontSize="25" Name="div" Click="div_Click" Background="Pink"/>
+            <Button Margin="103,233,16,-276" Grid.Column="1" Content="+" FontSize="25" Name="sum" Click="sum_Click" Background="Pink"></Button>
+            <Button Margin="103,302,16,-345" Grid.Column="1" Content="-" FontSize="25" Name="sub" Click="sub_Click" Background="Pink"></Button>
+
+            <Button Grid.ColumnSpan="2" Margin="97,365,92,-422" FontSize="30" Name="equal" Click="equal_Click " Background="Pink">=</Button>
+            <Button Margin="22,365,76,-422" Content="0" FontSize="25" Name="zero" Click="zero_Click" />
+            <Button Margin="0,365,16,-422" Grid.Column="1" FontSize="30" Name="in" HorizontalAlignment="Right" Width="65" Background="Pink" Click="in_Click">*</Button>
+        </Grid>
+    </StackPanel>
+</Window>
